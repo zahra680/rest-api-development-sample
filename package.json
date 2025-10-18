@@ -1,0 +1,15 @@
+{
+  "name": "esb-api-project",
+  "version": "1.0.0",
+  "description": "REST API Development Sample",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["api", "rest", "express", "backend"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
